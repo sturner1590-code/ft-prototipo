@@ -214,3 +214,9 @@ h3 { font: 800 20px/1.2 var(--serif); margin-bottom: 4px; }
   .hero-bg::after { background: linear-gradient(180deg, rgba(6,47,56,.82) 0%, rgba(6,47,56,.55) 45%, rgba(6,47,56,.15) 70%, var(--pet-2) 100%); }
   .hero-man { height: 46svh; right: -30px; opacity: 1; }
 }
+
+/* ---- Portada v4: retrato con proporción natural (no se aplasta) ---- */
+.hero-in { grid-template-columns: 1fr 1fr; }
+.hero-copy { position: relative; z-index: 3; }
+.hero-man { max-width: none; width: auto; height: min(74svh, 720px); aspect-ratio: 628 / 711; object-fit: contain; }
+@media (max-width: 767px) { .hero-man { height: 46svh; } }
