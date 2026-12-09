@@ -240,3 +240,12 @@ h3 { font: 800 20px/1.2 var(--serif); margin-bottom: 4px; }
 .fam-values span { font: 900 13px var(--sans); letter-spacing: .24em; text-transform: uppercase; color: var(--ocre); padding: 0 18px; }
 .fam-values span + span { border-left: 2px solid rgba(217,164,65,.5); }
 @media (max-width: 767px) { .fam-values span { padding: 0 10px; font-size: 12px; letter-spacing: .16em; } }
+
+/* ---- Cifras estables: los contadores ya no reacomodan el diseño al crecer ---- */
+.nums b, .nums3 b { font-variant-numeric: tabular-nums; white-space: nowrap; }
+.nums { display: grid; grid-template-columns: repeat(3, max-content); gap: 10px 32px; }
+@media (max-width: 767px) {
+  .nums { grid-template-columns: 1fr 1fr; }
+  .nums p:nth-child(3) { grid-column: 1 / -1; }
+  .step.big .nums b { color: #fff; }
+}
