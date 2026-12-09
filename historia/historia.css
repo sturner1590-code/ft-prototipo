@@ -232,3 +232,11 @@ h3 { font: 800 20px/1.2 var(--serif); margin-bottom: 4px; }
 .anei-card .anei-veil { position: absolute; inset: 0; background: linear-gradient(140deg, transparent 38%, rgba(255,255,255,.72) 72%, rgba(255,255,255,.94) 100%); }
 .anei-card .anei-logo { position: absolute; right: 18px; bottom: 16px; width: 44%; max-width: 230px; height: auto; object-fit: contain; }
 @media (max-width: 767px) { .anei-card .anei-logo { width: 48%; right: 12px; bottom: 12px; } }
+
+/* ---- Familia: frase en lugar de cifras ---- */
+.fam-lead { text-align: center; margin: 6px auto 44px; max-width: 820px; }
+.fam-quote { font: 800 clamp(24px, 3vw, 38px)/1.25 var(--serif); color: #fff; margin: 0 0 22px; }
+.fam-values { display: flex; justify-content: center; flex-wrap: wrap; gap: 8px 0; margin: 0; }
+.fam-values span { font: 900 13px var(--sans); letter-spacing: .24em; text-transform: uppercase; color: var(--ocre); padding: 0 18px; }
+.fam-values span + span { border-left: 2px solid rgba(217,164,65,.5); }
+@media (max-width: 767px) { .fam-values span { padding: 0 10px; font-size: 12px; letter-spacing: .16em; } }
