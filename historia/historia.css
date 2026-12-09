@@ -227,3 +227,8 @@ h3 { font: 800 20px/1.2 var(--serif); margin-bottom: 4px; }
     -webkit-mask-image: linear-gradient(180deg, transparent 0%, #000 22%); mask-image: linear-gradient(180deg, transparent 0%, #000 22%); }
   .hero-bg::after { background: linear-gradient(180deg, var(--pet-2) 0%, rgba(6,47,56,.7) 35%, rgba(6,47,56,.15) 62%, rgba(6,47,56,.1) 85%, var(--pet-2) 100%); }
 }
+
+/* ---- Servicio: foto ANEI con velo blanco y logo ---- */
+.anei-card .anei-veil { position: absolute; inset: 0; background: linear-gradient(140deg, transparent 38%, rgba(255,255,255,.72) 72%, rgba(255,255,255,.94) 100%); }
+.anei-card .anei-logo { position: absolute; right: 18px; bottom: 16px; width: 44%; max-width: 230px; height: auto; object-fit: contain; }
+@media (max-width: 767px) { .anei-card .anei-logo { width: 48%; right: 12px; bottom: 12px; } }
