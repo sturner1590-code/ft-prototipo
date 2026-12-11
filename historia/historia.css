@@ -258,3 +258,20 @@ h3 { font: 800 20px/1.2 var(--serif); margin-bottom: 4px; }
   .step.big .nums b { font-size: clamp(22px, 6.6vw, 30px); }
   .step.big .nums span { font-size: 11.5px; line-height: 1.3; }
 }
+
+/* ===== v11 · negocios + secundaria ===== */
+.biz { margin-top: 56px; padding-top: 28px; border-top: 1px solid rgba(6,47,56,.15); }
+.biz h3 { font: 700 clamp(22px, 2.4vw, 30px)/1.2 var(--serif); margin-bottom: 20px; }
+.biz ul { list-style: none; display: flex; flex-wrap: wrap; gap: 10px; }
+.biz li { padding: 10px 16px; border: 1.5px solid rgba(0,59,71,.25); border-radius: 999px; font-weight: 700; color: var(--pet); background: #fff; }
+.biz li.first { background: var(--pet); border-color: var(--pet); color: #fff; display: flex; flex-direction: column; border-radius: 14px; }
+.biz li.first span { font: 700 11px/1.3 var(--sans); letter-spacing: .12em; text-transform: uppercase; color: var(--ocre); }
+.sec-old { margin: 0 0 32px; height: clamp(160px, 26vw, 340px); }
+.sec-old img { object-position: 50% 55%; }
+.sec-acto { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-top: 24px; }
+.sec-acto .photo img { height: clamp(220px, 28vw, 380px); width: 100%; object-fit: cover; }
+@media (max-width: 767px) {
+  .sec-acto { grid-template-columns: 1fr; }
+  .sec-acto .photo img { height: 230px; }
+  .step.big .nums { grid-template-columns: auto auto; justify-content: start; gap: 8px 36px; }
+}
