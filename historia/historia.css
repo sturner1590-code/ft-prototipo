@@ -336,3 +336,20 @@ h3 { font: 800 20px/1.2 var(--serif); margin-bottom: 4px; }
 .biz-grid { grid-template-columns: repeat(5, 1fr); }
 @media (max-width: 1023px) { .biz-grid { grid-template-columns: repeat(3, 1fr); } }
 @media (max-width: 767px) { .biz-grid { grid-template-columns: 1fr 1fr; } .biz-grid li:last-child { grid-column: 1 / -1; } }
+
+/* ===== v16 · redes sociales en la barra ===== */
+.top-end { display: flex; align-items: center; gap: 18px; }
+.social { display: flex; gap: 4px; }
+.social a { display: grid; place-items: center; width: 36px; height: 36px; border-radius: 50%; color: #fff; opacity: .85; transition: background .2s, color .2s, opacity .2s; }
+.social a:hover, .social a:focus-visible { opacity: 1; color: var(--pet); background: var(--ocre); }
+.social svg { width: 18px; height: 18px; fill: currentColor; }
+@media (max-width: 767px) {
+  .top-end { gap: 8px; }
+  .social { gap: 0; }
+  .social a { width: 32px; height: 32px; }
+  .social svg { width: 17px; height: 17px; }
+}
+@media (max-width: 400px) { .sig { font-size: 17px; } }
+.sig { white-space: nowrap; }
+@media (max-width: 400px) { .sig { font-size: 15px; } .top-end { gap: 4px; } .social a { width: 30px; } .top .btn-sm { padding-left: 14px; padding-right: 14px; } }
+@media (max-width: 400px) { .top { padding-left: 14px; padding-right: 14px; gap: 8px; } .social a { width: 28px; } .top .btn-sm { padding-left: 12px; padding-right: 12px; } }
