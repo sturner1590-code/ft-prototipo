@@ -275,3 +275,22 @@ h3 { font: 800 20px/1.2 var(--serif); margin-bottom: 4px; }
   .sec-acto .photo img { height: 230px; }
   .step.big .nums { grid-template-columns: auto auto; justify-content: start; gap: 8px 36px; }
 }
+
+/* ===== v12 · familia: recorrido en el tiempo ===== */
+.mosaic.ft { grid-template-columns: repeat(4, 1fr); grid-template-rows: 250px 250px 420px; }
+.ft .f1 { grid-column: 1; grid-row: 1 / 3; }
+.ft .f2 { grid-column: 2 / 4; grid-row: 1; }
+.ft .f3 { grid-column: 2; grid-row: 2; }
+.ft .f4 { grid-column: 3; grid-row: 2; }
+.ft .f5 { grid-column: 4; grid-row: 1 / 3; }
+.ft .f6 { grid-column: 1 / 5; grid-row: 3; }
+.ft .f6 figcaption { font: 700 clamp(18px, 2vw, 26px) var(--serif); padding: 40px 20px 14px; }
+@media (max-width: 767px) {
+  .mosaic.ft { grid-template-columns: 1fr 1fr; grid-template-rows: 150px 150px 220px 230px; }
+  .ft .f1 { grid-column: 1; grid-row: 1 / 3; }
+  .ft .f2 { grid-column: 2; grid-row: 1; }
+  .ft .f3 { grid-column: 2; grid-row: 2; }
+  .ft .f4 { grid-column: 1; grid-row: 3; }
+  .ft .f5 { grid-column: 2; grid-row: 3; }
+  .ft .f6 { grid-column: 1 / 3; grid-row: 4; }
+}
