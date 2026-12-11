@@ -20,6 +20,7 @@
     { k: 'Aulas', t: 'Equipo nuevo para aprender', a: 'sec-antes-8.webp', b: 'sec-despues-5.webp' },
     { k: 'Gracias a', t: 'Fernando Turner Dávila', a: 'sec-con-niños.webp' },
     { k: 'Inauguración', t: 'Exalumnos de vuelta en su escuela', a: 'sec-despues-con administrativos.webp' },
+    { k: 'Comunidad', t: 'Recorriendo los pasillos renovados', a: 'sec-despues-conadministrativos3.webp' },
     { k: 'Hoy', t: 'Música y clases en espacios dignos', a: 'sec-despues-grupomusical.webp' },
     { k: 'Secundaria Fortunato Gutiérrez Cruz', t: 'Lista para las próximas generaciones', a: 'Secundaria despues.webp' }
   ];
