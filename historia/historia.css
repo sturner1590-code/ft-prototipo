@@ -332,3 +332,7 @@ h3 { font: 800 20px/1.2 var(--serif); margin-bottom: 4px; }
   .biz-grid li { padding: 16px 14px 18px; }
 }
 .biz .biz-grid li, .biz .biz-grid li.first { border: 0; border-radius: 0; font-weight: 400; }
+.biz-lead b { color: var(--pet); }
+.biz-grid { grid-template-columns: repeat(5, 1fr); }
+@media (max-width: 1023px) { .biz-grid { grid-template-columns: repeat(3, 1fr); } }
+@media (max-width: 767px) { .biz-grid { grid-template-columns: 1fr 1fr; } .biz-grid li:last-child { grid-column: 1 / -1; } }
