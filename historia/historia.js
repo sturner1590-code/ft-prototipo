@@ -64,3 +64,36 @@
 
   addEventListener("load", () => ScrollTrigger.refresh());
 })();
+
+/* ===== Video de negocios: Katcon (zoom out) y luego cada giro ===== */
+(function () {
+  var box = document.querySelector('.bv'); if (!box) return;
+  var slides = [].slice.call(box.querySelectorAll('.bv-s'));
+  var bars = box.querySelector('.bv-bars'), btn = box.querySelector('.bv-play');
+  var reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var DUR = function (k) { return k === 0 ? 3400 : 2600; };
+  var fills = slides.map(function () { var s = document.createElement('span'); s.innerHTML = '<i></i>'; bars.appendChild(s); return s.firstChild; });
+  var i = 0, t = 0, playing = !reduced, visible = false, last = 0;
+  slides.forEach(function (s, k) { s.style.setProperty('--d', DUR(k) + 'ms'); });
+  function show(k) {
+    slides[i].classList.remove('on'); i = k;
+    var img = slides[i].querySelector('img'); img.style.animation = 'none'; void img.offsetWidth; img.style.animation = '';
+    slides[i].classList.add('on'); t = 0;
+  }
+  function setPlay(p) {
+    playing = p; btn.textContent = p ? '\u275A\u275A' : '\u25B6'; btn.setAttribute('aria-label', p ? 'Pausar video' : 'Reproducir video');
+    slides.forEach(function (s) { s.querySelector('img').style.animationPlayState = p && visible ? 'running' : 'paused'; });
+  }
+  btn.addEventListener('click', function () { setPlay(!playing); });
+  new IntersectionObserver(function (en) { visible = en[0].isIntersecting; setPlay(playing); }, { threshold: 0.35 }).observe(box);
+  (function loop(now) {
+    if (playing && visible) {
+      t += now - (last || now);
+      if (t >= DUR(i)) show((i + 1) % slides.length);
+    }
+    last = now;
+    fills.forEach(function (f, k) { f.style.width = (k < i ? 100 : k === i ? Math.min(100, t / DUR(i) * 100) : 0) + '%'; });
+    requestAnimationFrame(loop);
+  })(0);
+  show(0); setPlay(playing);
+})();
