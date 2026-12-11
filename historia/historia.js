@@ -54,7 +54,7 @@
   enter(".stop", { y: 60 });
   enter(".step", { x: -60, y: 0 });
   enter(".facts li", { x: 40, y: 0 });
-  enter(".stack2 > *, .ph.wide, .wide-photo, .ba2 .photo, .nums3 p, .mosaic > *, .fam-lead p, .biz h3, .biz li, .sec-acto .photo", { y: 50 });
+  enter(".stack2 > *, .ph.wide, .wide-photo, .ba2 .photo, .nums3 p, .mosaic > *, .fam-lead p, .biz h3, .biz-lead, .biz-grid li, .sec-acto .photo", { y: 50 });
   enter(".close-quote, .close .sig-big, .close .btn");
 
   // ---- Ruta de estudio: la línea se dibuja al bajar (solo la línea, no el texto) ----

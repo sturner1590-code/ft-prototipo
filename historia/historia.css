@@ -313,3 +313,22 @@ h3 { font: 800 20px/1.2 var(--serif); margin-bottom: 4px; }
 .bv-play { position: absolute; z-index: 2; top: 4px; right: 8px; width: 44px; height: 30px; border: 0; background: none; color: #fff; font-size: 13px; cursor: pointer; }
 @media (prefers-reduced-motion: reduce) { .bv-s.on img { animation: none; } }
 @media (max-width: 767px) { .bv { aspect-ratio: 4 / 3; } }
+
+/* ===== v14 · negocios con look profesional ===== */
+.biz { margin-top: 64px; padding-top: 36px; border-top: 1px solid rgba(6,47,56,.15); }
+.biz-kicker { font: 900 12px var(--sans); letter-spacing: .18em; text-transform: uppercase; color: var(--ocre-2); margin-bottom: 8px; }
+.biz h3 { font: 800 clamp(26px, 3vw, 40px)/1.15 var(--serif); margin-bottom: 12px; }
+.biz-lead { color: var(--gris); max-width: 640px; margin-bottom: 28px; }
+.biz-grid { list-style: none; display: grid; grid-template-columns: repeat(3, 1fr); gap: 1px; background: rgba(6,47,56,.14); border: 1px solid rgba(6,47,56,.14); border-radius: 8px; overflow: hidden; }
+.biz-grid li { display: flex; flex-direction: column; gap: 4px; padding: 22px 22px 24px; background: #fff; position: relative; }
+.biz-grid li::before { content: ""; position: absolute; left: 0; top: 0; width: 36px; height: 3px; background: var(--ocre); }
+.biz-n { font: 900 13px var(--serif); color: var(--gris); opacity: .7; margin-bottom: 6px; }
+.biz-grid small { font: 700 11px/1.3 var(--sans); letter-spacing: .14em; text-transform: uppercase; color: var(--ocre-2); }
+.biz-grid b { font: 700 clamp(17px, 1.6vw, 20px)/1.3 var(--serif); color: var(--pet); }
+.biz-grid li.first { background: var(--pet); }
+.biz-grid li.first b { color: #fff; } .biz-grid li.first small { color: var(--ocre); } .biz-grid li.first .biz-n { color: #fff; }
+@media (max-width: 767px) {
+  .biz-grid { grid-template-columns: 1fr 1fr; }
+  .biz-grid li { padding: 16px 14px 18px; }
+}
+.biz .biz-grid li, .biz .biz-grid li.first { border: 0; border-radius: 0; font-weight: 400; }
